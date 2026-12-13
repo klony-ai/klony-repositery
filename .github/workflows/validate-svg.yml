@@ -1,0 +1,67 @@
+name: Validate SVG Assets
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-svg:
+    name: Validate SVG files
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Parse and validate all SVG files
+        shell: bash
+        run: |
+          python - <<'PY'
+          import sys
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          files = sorted(Path(".").rglob("*.svg"))
+          if not files:
+              print("No SVG files found.")
+              sys.exit(0)
+
+          errors = []
+          for path in files:
+              try:
+                  root = ET.parse(path).getroot()
+              except ET.ParseError as exc:
+                  errors.append(f"{path}: invalid SVG/XML: {exc}")
+                  continue
+
+              if not root.tag.endswith("svg"):
+                  errors.append(f"{path}: root element is not <svg>")
+
+              ids = {}
+              for element in root.iter():
+                  element_id = element.attrib.get("id")
+                  if element_id:
+                      if element_id in ids:
+                          errors.append(
+                              f"{path}: duplicate id '{element_id}' "
+                              f"(also used by {ids[element_id]})"
+                          )
+                      else:
+                          ids[element_id] = element.tag
+
+          if errors:
+              print("SVG validation failed:")
+              for error in errors:
+                  print(f" - {error}")
+              sys.exit(1)
+
+          print(f"SVG validation passed: {len(files)} file(s) checked.")
+          PY
