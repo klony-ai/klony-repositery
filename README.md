@@ -9,15 +9,9 @@
 
 ### Profile
 
-<p align="center">
-  <img src="docs/images/tablet-profile-preview.svg" alt="KLONY tablet Profile workspace with personal information and account settings" width="100%">
-</p>
+Profile has a dedicated documentation area containing all six Profile screens, their SVG previews, and design specifications.
 
-The tablet Profile preview uses the shared workspace frame for account identity and personal settings. Its sections cover personal information, security, subscription and usage, notifications, preferences, and team management. The theme toggle remains in the shared navigation rail.
-
-Profile has its own detailed documentation and six dedicated tablet SVG previews:
-
-- [Open Profile documentation](profile/README.md) — view all Profile screens, specifications, and design notes.
+- [Open Profile documentation](profile/README.md)
 
 ### Chat
 
@@ -151,7 +145,9 @@ klony-repositery/
 │   ├── design/
 │   │   └── klony-layout.json
 │   └── images/
-│       └── ...
+│       ├── tablet-chat-preview.svg
+│       ├── tablet-projects-preview.svg
+│       └── tablet-plugins-preview.svg
 ├── profile/
 │   ├── README.md
 │   └── images/
@@ -161,8 +157,6 @@ klony-repositery/
 │       ├── notifications.svg
 │       ├── preferences.svg
 │       └── team-members.svg
-│       ├── tablet-chat-preview.svg
-│       └── tablet-projects-preview.svg
 └── README.md
 ```
 
