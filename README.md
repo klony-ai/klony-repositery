@@ -23,7 +23,7 @@ Profile has a dedicated documentation area containing all six Profile screens, t
   <img src="docs/images/tablet-chat-preview.svg" alt="KLONY tablet Chat layout with Profile, Chat, Projects, and Plugins navigation" width="100%">
 </p>
 
-The tablet Chat preview uses the shared KLONY workspace frame: a compact navigation rail, a searchable conversation sidebar, and a focused conversation area. It uses a deep-black background, warm yellow accents, and no right-side information panel.
+The tablet Chat preview uses the shared KLONY workspace frame: a compact navigation rail, a searchable conversation sidebar, and a focused conversation area. It uses a deep-black background, warm yellow accents, and no right-side information panel. The Chat header's three-dot menu opens a compact Chat Management popover for creating, finding, pinning, and archiving conversations, with a destructive clear-all action protected by confirmation. [View the Chat header menu preview](docs/images/chat-header-menu.svg).
 
 ### Projects
 
@@ -81,6 +81,25 @@ Plugins is the global integration center for connecting and managing external se
 Authentication is provider-specific. Depending on the service, a connection may use OAuth, a bot token, a QR-based flow, or another supported authorization method. Integrations should follow least-privilege access and allow users to revoke access. A connected integration may be shared with Chat, AI agents, and Projects only within its granted permissions.
 
 These are planned workspace capabilities; their presence in the design does not imply that the underlying integrations are already implemented.
+
+## Chat Header Menu
+
+The three-dot menu in the Chat conversation header is dedicated to conversation-list management. Its compact popover includes:
+
+- **New Chat** — start a fresh conversation.
+- **Search Chats** — find a conversation by its content or title.
+- **Pinned Chats** — access conversations the user has pinned.
+- **Archived Chats** — review and restore archived conversations.
+- **Chat Folders** — organize conversations into folders; planned for a later iteration.
+- **Delete All Chats** — remove conversation history after an explicit confirmation.
+
+The menu follows the shared black-and-warm-yellow design system. The SVG is a design preview; it does not imply that these menu actions are implemented in the application.
+
+<p align="center">
+  <img src="docs/images/chat-header-menu.svg" alt="KLONY Chat header three-dot menu with conversation management actions" width="82%">
+</p>
+
+The canonical menu specification is included in `tablet.chat.main.header.moreMenu` in [docs/design/klony-layout.json](docs/design/klony-layout.json).
 
 ## Projects Workspace
 
@@ -172,7 +191,7 @@ klony-repositery/
 - [x] Tablet Profile layout SVG preview
 - [x] Profile documentation separated into `profile/README.md`
 - [x] Six dedicated Profile tablet SVG previews documented
-- [x] Tablet Chat layout SVG preview
+- [x] Tablet Chat layout SVG preview\n- [x] Chat header conversation-management menu SVG preview\n- [x] Chat header menu specification and README documentation
 - [x] Tablet Projects layout SVG preview
 - [x] Tablet Plugins layout SVG preview
 - [x] Plugins integration hub documented
