@@ -43,6 +43,25 @@ The tablet Plugins preview uses the same shared workspace frame. Plugins is the 
 
 > These SVG files are design previews, not screenshots of a running application.
 
+## Mobile Chat Workspace
+
+The mobile Chat design is a phone-specific layout, not a scaled-down tablet workspace. It keeps the KLONY navigation rail on the left and uses a single active content panel: the conversation list and an open conversation are separate navigation states.
+
+<p align="center">
+  <img src="docs/images/mobile-chat-preview.svg" alt="KLONY mobile Chat screens showing the conversation list and an active conversation with a curved left navigation rail" width="82%">
+</p>
+
+Mobile Chat design details:
+
+- **Curved left navigation rail** — a compact 64px rail remains visible on both Chat List and Active Conversation screens.
+- **KLONY color system** — deep black surfaces, warm ivory text, muted neutral borders, and the existing warm yellow accent `#F2C94C`; no separate mobile palette is introduced.
+- **Chat List** — New Chat, Search, All, Pinned, Archived, and date-grouped conversation history.
+- **Active Conversation** — a back action returns to the chat list while preserving its scroll position; the left rail remains visible.
+- **Composer** — multiline input with attachment, voice input, and yellow send action.
+- **Phone behavior** — content uses the remaining viewport width and respects device safe areas.
+
+The canonical phone layout is defined in `mobile.chat` in [docs/design/klony-layout.json](docs/design/klony-layout.json). The SVG is a design preview only; it does not imply that the mobile interface or its interactions are implemented.
+
 ## Main Navigation
 
 | Navigation item | Purpose |
@@ -191,7 +210,7 @@ klony-repositery/
 - [x] Tablet Profile layout SVG preview
 - [x] Profile documentation separated into `profile/README.md`
 - [x] Six dedicated Profile tablet SVG previews documented
-- [x] Tablet Chat layout SVG preview\n- [x] Chat header conversation-management menu SVG preview\n- [x] Chat header menu specification and README documentation
+- [x] Tablet Chat layout SVG preview\n- [x] Mobile Chat layout SVG preview and phone-specific JSON specification\n- [x] Chat header conversation-management menu SVG preview\n- [x] Chat header menu specification and README documentation
 - [x] Tablet Projects layout SVG preview
 - [x] Tablet Plugins layout SVG preview
 - [x] Plugins integration hub documented
