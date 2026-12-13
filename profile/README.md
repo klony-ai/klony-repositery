@@ -123,3 +123,13 @@ profile/
     ├── preferences.svg
     └── team-members.svg
 ```
+
+## Mobile Profile
+
+The phone-specific Profile layout uses the curved left navigation rail on the Profile overview. Selecting an account section hides the global rail and opens a full-screen detail view. The Back action returns to the overview.
+
+<p align="center">
+  <img src="../docs/images/mobile-profile-preview.svg" alt="KLONY mobile Profile overview and full-screen Security detail" width="82%">
+</p>
+
+The mobile layout uses the shared KLONY black, ivory, and warm yellow design tokens. Its canonical specification is under `mobile.profile` in [../docs/design/klony-layout.json](../docs/design/klony-layout.json). The SVG is a static design preview, not an implemented application screen.
