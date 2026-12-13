@@ -7,6 +7,14 @@
 
 ## Tablet Layout Previews
 
+### Profile
+
+<p align="center">
+  <img src="docs/images/tablet-profile-preview.svg" alt="KLONY tablet Profile workspace with personal information and account settings" width="100%">
+</p>
+
+The tablet Profile preview uses the shared workspace frame for account identity and personal settings. Its sections cover personal information, security, subscription and usage, notifications, preferences, and team management. The theme toggle remains in the shared navigation rail.
+
 ### Chat
 
 <p align="center">
@@ -37,13 +45,26 @@ The tablet Plugins preview uses the same shared workspace frame. Plugins is the 
 
 | Navigation item | Purpose |
 |---|---|
-| Profile | Account identity, avatar, and personal preferences |
+| Profile | Account identity, personal information, security, subscription, usage, and account preferences |
 | Chat | AI conversations, chat history, and agent selection |
 | Projects | Manage applications and services, including source code, domains, hosting, deployments, and project operations |
 | Plugins | Browse, connect, and manage external integrations |
 | Settings | Application preferences and configuration |
 
 Settings and the theme toggle are placed at the bottom of the navigation rail.
+
+## Profile Workspace
+
+Profile is the account and personal-settings center. It includes:
+
+- **Personal Information** — avatar, display name, username, email address, website, and bio.
+- **Security** — password, two-factor authentication, and active sessions.
+- **Subscription & Usage** — current plan, AI usage, and billing history.
+- **Notifications** — email and workspace notification preferences.
+- **Preferences** — language, regional settings, and appearance preferences. The global theme toggle remains in the shared navigation rail.
+- **Team & Members** — workspace members, roles, and access management.
+
+The profile preview uses illustrative account details and does not represent live account data. These are planned workspace capabilities; their presence in the design does not imply that the underlying features are already implemented.
 
 ## Plugins Workspace
 
@@ -95,7 +116,7 @@ The canonical layout configuration is maintained in [docs/design/klony-layout.js
 | Tablet portrait | Shared navigation rail with a collapsible contextual sidebar |
 | Mobile | Single active panel with contextual navigation |
 
-Chat, Projects, and Plugins share the same design tokens and structural dimensions to keep navigation and workspace transitions consistent.
+Profile, Chat, Projects, and Plugins share the same design tokens and structural dimensions to keep navigation and workspace transitions consistent.
 
 ## Core Chat Features
 
@@ -126,6 +147,7 @@ klony-repositery/
 │   ├── design/
 │   │   └── klony-layout.json
 │   └── images/
+│       ├── tablet-profile-preview.svg
 │       ├── tablet-chat-preview.svg
 │       └── tablet-projects-preview.svg
 └── README.md
@@ -134,8 +156,10 @@ klony-repositery/
 ## Development Status
 
 - [x] Shared navigation and workspace design specification
-- [x] Shared design tokens for Chat and Projects
+- [x] Shared design tokens for Profile, Chat, Projects, and Plugins
 - [x] Responsive behavior defined for desktop and tablet
+- [x] Tablet Profile layout SVG preview
+- [x] Profile account workspace documented
 - [x] Tablet Chat layout SVG preview
 - [x] Tablet Projects layout SVG preview
 - [x] Tablet Plugins layout SVG preview
