@@ -1,101 +1,205 @@
 {
   "app": {
     "name": "KLONY",
-    "layout": "two-panel",
+    "layout": "two-panel-workspace",
     "theme": "dark",
-    "height": "100vh",
-    "width": "100vw",
-    "description": "Two-panel AI workspace without a right information panel."
-  },
-  "panels": {
-    "navigation": {
-      "width": 58,
-      "position": "left",
-      "logo": "original-klony-logo",
-      "items": [
-        "dashboard",
-        "chat",
-        "agents",
-        "settings"
-      ],
-      "bottomItems": [
-        "theme-toggle",
-        "profile"
-      ]
-    },
-    "chatSidebar": {
-      "width": 280,
-      "search": true,
-      "newChat": true,
-      "conversationGroups": [
-        "Today",
-        "Yesterday",
-        "Previous 7 Days",
-        "Older"
-      ],
-      "conversationItem": {
-        "title": true,
-        "preview": true,
-        "date": true,
-        "activeBackground": "#303030"
-      },
-      "footer": {
-        "clearAllChats": true
-      }
-    },
-    "conversation": {
-      "width": "flexible",
-      "header": {
-        "height": 56,
-        "showTitle": true,
-        "actions": [
-          "delete",
-          "more"
-        ]
-      },
-      "messages": {
-        "assistantBackground": "#222222",
-        "userBackground": "#222222",
-        "streaming": true,
-        "imageSupport": true,
-        "fileSupport": true,
-        "actions": [
-          "copy",
-          "like",
-          "dislike",
-          "branch"
-        ]
-      },
-      "composer": {
-        "position": "bottom",
-        "multiline": true,
-        "attachments": true,
-        "voiceInput": true,
-        "sendButton": true
-      }
+    "description": "Consistent two-panel workspace shared by Chat and Projects. No right information panel.",
+    "responsive": {
+      "desktop": "navigation-rail + contextual-sidebar + main-content",
+      "tablet": "navigation-rail + contextual-sidebar + main-content; sidebar may collapse when space is constrained",
+      "mobile": "single-panel with contextual navigation"
     }
-  },
-  "rightPanel": null,
-  "responsive": {
-    "desktop": "two-panel",
-    "tablet": "collapsible-sidebar",
-    "mobile": "single-panel"
   },
   "designTokens": {
     "colors": {
-      "background": "#111111",
-      "navigation": "#090909",
-      "sidebar": "#171717",
-      "conversation": "#111111",
-      "surface": "#222222",
-      "active": "#303030",
-      "text": "#F5F5F5",
-      "mutedText": "#9A9A9A"
+      "background": "#000000",
+      "navigation": "#000000",
+      "sidebar": "#080808",
+      "mainContent": "#050505",
+      "header": "#141414",
+      "surface": "#171717",
+      "surfaceElevated": "#242424",
+      "surfaceInput": "#292825",
+      "border": "#292929",
+      "borderSubtle": "#202020",
+      "accent": "#F2C94C",
+      "accentDeep": "#51421B",
+      "accentText": "#FFE58A",
+      "text": "#F4EEE3",
+      "textSecondary": "#C9C1B4",
+      "mutedText": "#AAA397",
+      "success": "#79B98B",
+      "warning": "#D7AE53"
+    },
+    "typography": {
+      "fontFamily": "Arial, sans-serif",
+      "headingWeight": 700,
+      "bodyWeight": 400
     },
     "dimensions": {
-      "navigationWidth": 58,
-      "chatSidebarWidth": 280,
-      "conversationHeaderHeight": 56
+      "tabletCanvas": {
+        "width": 1440,
+        "height": 900
+      },
+      "tabletFrame": {
+        "x": 70,
+        "y": 54,
+        "width": 1300,
+        "height": 792,
+        "radius": 22
+      },
+      "navigationRailWidth": 76,
+      "contextualSidebarWidth": 330,
+      "mainContentWidth": "flexible",
+      "mainHeaderHeight": 66,
+      "sidebarPaddingHorizontal": 24
+    },
+    "shape": {
+      "navigationActiveRadius": 11,
+      "cardRadius": 13,
+      "inputRadius": 11,
+      "buttonRadius": 9
+    }
+  },
+  "sharedPanels": {
+    "navigation": {
+      "width": 76,
+      "position": "left",
+      "logo": "original-klony-logo",
+      "items": [
+        "profile",
+        "chat",
+        "projects",
+        "plugins"
+      ],
+      "bottomItems": [
+        "theme-toggle",
+        "settings"
+      ],
+      "activeItem": "accent-background-with-dark-icon",
+      "inactiveItem": "muted-outline-icon"
+    },
+    "rightPanel": null
+  },
+  "tablet": {
+    "chat": {
+      "layout": "navigation-rail + chat-sidebar + conversation",
+      "navigationRailWidth": 76,
+      "sidebar": {
+        "width": 330,
+        "title": "Chats",
+        "search": true,
+        "newChat": true,
+        "groups": [
+          "Today",
+          "Yesterday",
+          "Previous 7 Days",
+          "Older"
+        ],
+        "item": {
+          "title": true,
+          "preview": true,
+          "date": true,
+          "activeBackground": "#171717",
+          "activeText": "#F4EEE3"
+        },
+        "footer": "clear-all-chats"
+      },
+      "main": {
+        "width": "flexible",
+        "headerHeight": 66,
+        "header": {
+          "showConversationTitle": true,
+          "actions": [
+            "delete",
+            "more"
+          ]
+        },
+        "messages": {
+          "assistantBackground": "#242424",
+          "userBackground": "#171717",
+          "text": "#F4EEE3",
+          "streaming": true,
+          "imageSupport": true,
+          "fileSupport": true,
+          "actions": [
+            "copy",
+            "like",
+            "dislike",
+            "branch"
+          ]
+        },
+        "composer": {
+          "position": "bottom",
+          "background": "#171717",
+          "border": "#333333",
+          "multiline": true,
+          "attachments": true,
+          "voiceInput": true,
+          "sendButton": {
+            "background": "#F2C94C",
+            "iconColor": "#111111"
+          }
+        }
+      },
+      "responsive": {
+        "landscape": "keep-navigation-rail-and-330px-chat-sidebar",
+        "constrainedWidth": "collapsible-chat-sidebar",
+        "portrait": "navigation-rail-with-collapsible-chat-sidebar"
+      },
+      "preview": "docs/images/tablet-chat-preview.svg"
+    },
+    "projects": {
+      "layout": "navigation-rail + projects-sidebar + project-workspace",
+      "navigationRailWidth": 76,
+      "sidebar": {
+        "width": 330,
+        "title": "Projects",
+        "search": true,
+        "createProject": true,
+        "groups": [
+          "Your Projects"
+        ],
+        "projectItem": {
+          "name": true,
+          "projectType": true,
+          "statusIndicator": true,
+          "activeBackground": "#24211A",
+          "activeBorder": "#6B5724"
+        },
+        "footer": "manage-projects"
+      },
+      "main": {
+        "width": "flexible",
+        "headerHeight": 66,
+        "header": {
+          "showProjectName": true,
+          "showEnvironmentStatus": true,
+          "actions": [
+            "more"
+          ]
+        },
+        "overview": {
+          "sections": [
+            "project-status",
+            "domains",
+            "latest-deployment"
+          ]
+        },
+        "resources": [
+          "source-code",
+          "domains-and-ssl",
+          "hosting-and-vps",
+          "deployments"
+        ],
+        "recentActivity": true
+      },
+      "responsive": {
+        "landscape": "keep-navigation-rail-and-330px-projects-sidebar",
+        "constrainedWidth": "collapsible-projects-sidebar",
+        "portrait": "navigation-rail-with-collapsible-projects-sidebar"
+      },
+      "preview": "docs/images/tablet-projects-preview.svg"
     }
   }
 }
