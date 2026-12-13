@@ -302,9 +302,9 @@
         "width": "flexible",
         "headerHeight": 66,
         "header": {
-          "title": "Personal Information",
+          "title": "Contextual account settings",
           "actions": [
-            "edit-profile"
+            "section-specific-actions"
           ]
         },
         "sections": {
@@ -336,30 +336,91 @@
           "website",
           "bio"
         ],
-        "security": [
-          "password",
-          "two-factor-authentication",
-          "active-sessions"
-        ],
-        "subscriptionAndUsage": [
-          "current-plan",
-          "ai-usage",
-          "billing-history"
-        ],
-        "notifications": [
-          "email-notifications",
-          "workspace-notifications"
-        ],
-        "preferences": [
-          "language",
-          "appearance-preferences",
-          "regional-settings"
-        ],
-        "teamAndMembers": [
-          "workspace-members",
-          "roles",
-          "access-management"
-        ]
+        "security": {
+          "sections": [
+            "password",
+            "two-factor-authentication",
+            "active-sessions",
+            "login-history",
+            "connected-devices"
+          ],
+          "actions": [
+            "change-password",
+            "configure-two-factor-authentication",
+            "revoke-session",
+            "sign-out-other-devices"
+          ],
+          "preview": "docs/images/tablet-security-preview.svg"
+        },
+        "subscriptionAndUsage": {
+          "sections": [
+            "current-plan",
+            "ai-credit-usage",
+            "usage-breakdown",
+            "usage-limits",
+            "billing-history",
+            "payment-methods"
+          ],
+          "actions": [
+            "view-plans",
+            "review-invoices",
+            "manage-payment-method"
+          ],
+          "preview": "docs/images/tablet-subscription-usage-preview.svg"
+        },
+        "notifications": {
+          "channels": [
+            "email",
+            "in-app"
+          ],
+          "categories": [
+            "security-alerts",
+            "project-updates",
+            "deployment-notifications",
+            "ai-agent-activity",
+            "product-announcements"
+          ],
+          "controls": [
+            "enabled",
+            "disabled"
+          ],
+          "preview": "docs/images/tablet-notifications-preview.svg"
+        },
+        "preferences": {
+          "sections": [
+            "language",
+            "time-zone",
+            "date-format",
+            "time-format",
+            "default-ai-model",
+            "default-workspace",
+            "accessibility"
+          ],
+          "themeControl": "shared-navigation-rail",
+          "preview": "docs/images/tablet-preferences-preview.svg"
+        },
+        "teamAndMembers": {
+          "sections": [
+            "workspace-members",
+            "pending-invitations",
+            "roles-and-permissions",
+            "workspace-access"
+          ],
+          "roles": [
+            "owner",
+            "admin",
+            "editor",
+            "viewer"
+          ],
+          "actions": [
+            "invite-member",
+            "change-role",
+            "resend-invitation",
+            "revoke-invitation",
+            "remove-member"
+          ],
+          "preview": "docs/images/tablet-team-members-preview.svg"
+        }
       },
       "responsive": {
         "landscape": "keep-navigation-rail-and-330px-profile-sidebar",
@@ -368,7 +429,8 @@
       },
       "notes": [
         "Theme toggle remains in the shared navigation rail and is not duplicated in Profile.",
-        "Account data shown in the SVG is illustrative placeholder content."
+        "Account data shown in the SVG is illustrative placeholder content.",
+        "Each Profile sidebar section has its own dedicated tablet SVG preview."
       ],
       "preview": "docs/images/tablet-profile-preview.svg"
     }
