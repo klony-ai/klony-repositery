@@ -492,5 +492,127 @@
       ],
       "preview": "profile/images/personal-information.svg"
     }
+  },
+  "mobile": {
+    "chat": {
+      "target": "mobile-phones",
+      "canvas": "390x844-reference",
+      "layout": "curved-left-navigation-rail + single-active-chat-panel",
+      "navigationRail": {
+        "width": 64,
+        "position": "left",
+        "style": "narrow-organic-curved-edge",
+        "background": "linear-gradient(#51421B,#11100D)",
+        "activeItem": {
+          "shape": "large-circle",
+          "background": "#F2C94C",
+          "iconColor": "#111111"
+        },
+        "inactiveItem": {
+          "shape": "circle",
+          "background": "#211D12",
+          "iconColor": "#F4EEE3"
+        },
+        "items": [
+          "chat",
+          "profile",
+          "projects",
+          "plugins"
+        ],
+        "bottomItems": [
+          "theme-toggle",
+          "settings"
+        ],
+        "logo": "original-klony-logo"
+      },
+      "chatList": {
+        "header": {
+          "title": "KLONY AI",
+          "actions": [
+            "search",
+            "more"
+          ]
+        },
+        "title": "Chats",
+        "primaryAction": "new-chat",
+        "search": true,
+        "filters": [
+          "all",
+          "pinned",
+          "archived"
+        ],
+        "groups": [
+          "Today",
+          "Yesterday",
+          "Previous 7 Days",
+          "Older"
+        ],
+        "item": {
+          "title": true,
+          "preview": true,
+          "time": true,
+          "activeBackground": "#24211A",
+          "activeBorder": "#F2C94C"
+        },
+        "moreMenu": "tablet.chat.main.header.moreMenu"
+      },
+      "conversation": {
+        "header": {
+          "backAction": "return-to-chat-list",
+          "showConversationTitle": true,
+          "showAgentStatus": true,
+          "actions": [
+            "more"
+          ]
+        },
+        "messages": {
+          "userBackground": "#242424",
+          "assistantBackground": "#242424",
+          "text": "#F4EEE3",
+          "streaming": true,
+          "imageSupport": true,
+          "fileSupport": true,
+          "actions": [
+            "copy",
+            "like",
+            "dislike",
+            "branch"
+          ]
+        },
+        "composer": {
+          "position": "bottom",
+          "multiline": true,
+          "attachments": true,
+          "voiceInput": true,
+          "sendButton": {
+            "background": "#F2C94C",
+            "iconColor": "#111111"
+          }
+        }
+      },
+      "navigationBehavior": {
+        "mode": "single-panel",
+        "chatListToConversation": "open-selected-conversation",
+        "conversationToChatList": "header-back-action",
+        "railRemainsVisible": true,
+        "preserveScrollPosition": true
+      },
+      "dimensions": {
+        "navigationRailWidth": 64,
+        "content": "remaining-viewport-width",
+        "minimumContentWidth": 280,
+        "headerHeight": 64,
+        "safeArea": "respect-device-safe-areas"
+      },
+      "colorsReference": "designTokens.colors",
+      "preview": "docs/images/mobile-chat-preview.svg",
+      "notes": [
+        "This is a phone-specific layout, not a scaled tablet layout.",
+        "The left rail remains visible on both the chat list and active conversation screens.",
+        "The chat list and active conversation occupy the same content area as separate mobile navigation states.",
+        "Use the existing tablet design tokens for color, typography, borders, and surfaces; do not introduce a separate palette.",
+        "SVG content is a design preview and does not imply that application behavior is implemented."
+      ]
+    }
   }
 }
