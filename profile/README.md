@@ -16,7 +16,7 @@ All six screens below use the same frame, navigation, spacing, typography, and v
 Manage account identity and public-facing profile details.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/klony-ai/klony-repositery/main/profile/images/personal-information.svg" alt="KLONY Personal Information tablet preview" width="100%">
+  <img src="https://github.com/klony-ai/klony-repositery/blob/main/profile/images/personal-information.svg?raw=true" alt="KLONY Personal Information tablet preview" width="100%">
 </p>
 
 Includes:
@@ -30,7 +30,7 @@ Includes:
 Manage account protection and active sign-in sessions.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/klony-ai/klony-repositery/main/profile/images/security.svg" alt="KLONY Security tablet preview" width="100%">
+  <img src="https://github.com/klony-ai/klony-repositery/blob/main/profile/images/security.svg?raw=true" alt="KLONY Security tablet preview" width="100%">
 </p>
 
 Includes:
@@ -45,7 +45,7 @@ Includes:
 Review the current plan, AI consumption, and billing information.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/klony-ai/klony-repositery/main/profile/images/subscription-usage.svg" alt="KLONY Subscription and Usage tablet preview" width="100%">
+  <img src="https://github.com/klony-ai/klony-repositery/blob/main/profile/images/subscription-usage.svg?raw=true" alt="KLONY Subscription and Usage tablet preview" width="100%">
 </p>
 
 Includes:
@@ -60,7 +60,7 @@ Includes:
 Control which workspace events generate notifications.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/klony-ai/klony-repositery/main/profile/images/notifications.svg" alt="KLONY Notifications tablet preview" width="100%">
+  <img src="https://github.com/klony-ai/klony-repositery/blob/main/profile/images/notifications.svg?raw=true" alt="KLONY Notifications tablet preview" width="100%">
 </p>
 
 Includes:
@@ -76,7 +76,7 @@ Includes:
 Configure language, regional formats, and default workspace behavior.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/klony-ai/klony-repositery/main/profile/images/preferences.svg" alt="KLONY Preferences tablet preview" width="100%">
+  <img src="https://github.com/klony-ai/klony-repositery/blob/main/profile/images/preferences.svg?raw=true" alt="KLONY Preferences tablet preview" width="100%">
 </p>
 
 Includes:
@@ -94,7 +94,7 @@ The global theme toggle remains in the shared navigation rail and is not duplica
 Manage workspace membership, invitations, roles, and access.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/klony-ai/klony-repositery/main/profile/images/team-members.svg" alt="KLONY Team and Members tablet preview" width="100%">
+  <img src="https://github.com/klony-ai/klony-repositery/blob/main/profile/images/team-members.svg?raw=true" alt="KLONY Team and Members tablet preview" width="100%">
 </p>
 
 Includes:
