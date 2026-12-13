@@ -3,7 +3,7 @@
     "name": "KLONY",
     "layout": "two-panel-workspace",
     "theme": "dark",
-    "description": "Consistent two-panel workspace shared by Chat and Projects. No right information panel.",
+    "description": "Consistent workspace shared by Chat, Projects, and Plugins. No right information panel.",
     "responsive": {
       "desktop": "navigation-rail + contextual-sidebar + main-content",
       "tablet": "navigation-rail + contextual-sidebar + main-content; sidebar may collapse when space is constrained",
@@ -200,6 +200,79 @@
         "portrait": "navigation-rail-with-collapsible-projects-sidebar"
       },
       "preview": "docs/images/tablet-projects-preview.svg"
+    },
+    "plugins": {
+      "layout": "navigation-rail + plugins-sidebar + integrations-workspace",
+      "navigationRailWidth": 76,
+      "sidebar": {
+        "width": 330,
+        "title": "Plugins",
+        "search": true,
+        "sections": [
+          "All integrations",
+          "Connected",
+          "Available",
+          "Manage accounts"
+        ],
+        "connectedServices": [
+          "Telegram",
+          "Gmail",
+          "GitHub",
+          "WhatsApp"
+        ],
+        "footer": "manage-accounts"
+      },
+      "main": {
+        "width": "flexible",
+        "headerHeight": 66,
+        "header": {
+          "title": "Integrations",
+          "showConnectionSummary": true
+        },
+        "sections": [
+          "connected-integrations",
+          "available-integrations",
+          "permission-management"
+        ],
+        "connectedIntegrations": [
+          "Telegram",
+          "Gmail",
+          "GitHub",
+          "WhatsApp"
+        ],
+        "availableIntegrations": [
+          "Google Drive",
+          "Discord",
+          "Notion",
+          "Google Calendar"
+        ],
+        "accountManagement": {
+          "authentication": [
+            "OAuth",
+            "provider-specific-authorization",
+            "bot-token-or-QR-when-supported"
+          ],
+          "permissions": [
+            "read",
+            "send",
+            "manage",
+            "write"
+          ],
+          "actions": [
+            "connect",
+            "reconnect",
+            "disconnect",
+            "review-permissions"
+          ]
+        },
+        "accessPrinciple": "least-privilege-per-integration"
+      },
+      "responsive": {
+        "landscape": "keep-navigation-rail-and-330px-plugins-sidebar",
+        "constrainedWidth": "collapsible-plugins-sidebar",
+        "portrait": "navigation-rail-with-collapsible-plugins-sidebar"
+      },
+      "preview": "docs/images/tablet-plugins-preview.svg"
     }
   }
 }
