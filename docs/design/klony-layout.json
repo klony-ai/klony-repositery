@@ -1,0 +1,101 @@
+{
+  "app": {
+    "name": "KLONY",
+    "layout": "two-panel",
+    "theme": "dark",
+    "height": "100vh",
+    "width": "100vw",
+    "description": "Two-panel AI workspace without a right information panel."
+  },
+  "panels": {
+    "navigation": {
+      "width": 58,
+      "position": "left",
+      "logo": "original-klony-logo",
+      "items": [
+        "dashboard",
+        "chat",
+        "agents",
+        "settings"
+      ],
+      "bottomItems": [
+        "theme-toggle",
+        "profile"
+      ]
+    },
+    "chatSidebar": {
+      "width": 280,
+      "search": true,
+      "newChat": true,
+      "conversationGroups": [
+        "Today",
+        "Yesterday",
+        "Previous 7 Days",
+        "Older"
+      ],
+      "conversationItem": {
+        "title": true,
+        "preview": true,
+        "date": true,
+        "activeBackground": "#303030"
+      },
+      "footer": {
+        "clearAllChats": true
+      }
+    },
+    "conversation": {
+      "width": "flexible",
+      "header": {
+        "height": 56,
+        "showTitle": true,
+        "actions": [
+          "delete",
+          "more"
+        ]
+      },
+      "messages": {
+        "assistantBackground": "#222222",
+        "userBackground": "#222222",
+        "streaming": true,
+        "imageSupport": true,
+        "fileSupport": true,
+        "actions": [
+          "copy",
+          "like",
+          "dislike",
+          "branch"
+        ]
+      },
+      "composer": {
+        "position": "bottom",
+        "multiline": true,
+        "attachments": true,
+        "voiceInput": true,
+        "sendButton": true
+      }
+    }
+  },
+  "rightPanel": null,
+  "responsive": {
+    "desktop": "two-panel",
+    "tablet": "collapsible-sidebar",
+    "mobile": "single-panel"
+  },
+  "designTokens": {
+    "colors": {
+      "background": "#111111",
+      "navigation": "#090909",
+      "sidebar": "#171717",
+      "conversation": "#111111",
+      "surface": "#222222",
+      "active": "#303030",
+      "text": "#F5F5F5",
+      "mutedText": "#9A9A9A"
+    },
+    "dimensions": {
+      "navigationWidth": 58,
+      "chatSidebarWidth": 280,
+      "conversationHeaderHeight": 56
+    }
+  }
+}
