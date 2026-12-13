@@ -62,6 +62,32 @@ Mobile Chat design details:
 
 The canonical phone layout is defined in `mobile.chat` in [docs/design/klony-layout.json](docs/design/klony-layout.json). The SVG is a design preview only; it does not imply that the mobile interface or its interactions are implemented.
 
+## Mobile Profile, Projects & Plugins
+
+The phone layouts for Profile, Projects, and Plugins follow the same navigation behavior as Mobile Chat: the curved left navigation rail appears on each module's overview/list screen. Opening a section, project, or integration hides the global rail and opens a full-screen detail view. The detail header's Back action returns to the previous overview and restores its scroll position.
+
+### Profile
+
+<p align="center"><img src="docs/images/mobile-profile-preview.svg" alt="KLONY mobile Profile overview and full-screen Security detail" width="82%"></p>
+
+The Profile overview contains the account summary and six account sections: Personal Information, Security, Subscription & Usage, Notifications, Preferences, and Team & Members. Selecting a section opens it full-screen.
+
+### Projects
+
+<p align="center"><img src="docs/images/mobile-projects-preview.svg" alt="KLONY mobile Projects list and full-screen project detail" width="82%"></p>
+
+The Projects overview contains search, New Project, and the project list with type and status. Selecting a project opens its full-screen overview and resources, including source code, domains, deployments, and hosting.
+
+### Plugins
+
+<p align="center"><img src="docs/images/mobile-plugins-preview.svg" alt="KLONY mobile Plugins directory and full-screen integration detail" width="82%"></p>
+
+The Plugins directory contains search and All, Connected, and Available filters. Selecting an integration opens a full-screen detail view for connection status, permissions, and connection management.
+
+All three mobile layouts reuse the tablet design tokens: deep black surfaces, warm ivory text, neutral borders, and warm yellow `#F2C94C`. These are static design previews and specifications, not evidence that the mobile application interactions are implemented.
+
+Canonical specifications are defined under `mobile.profile`, `mobile.projects`, and `mobile.plugins` in [docs/design/klony-layout.json](docs/design/klony-layout.json).
+
 ## Main Navigation
 
 | Navigation item | Purpose |
@@ -210,7 +236,7 @@ klony-repositery/
 - [x] Tablet Profile layout SVG preview
 - [x] Profile documentation separated into `profile/README.md`
 - [x] Six dedicated Profile tablet SVG previews documented
-- [x] Tablet Chat layout SVG preview\n- [x] Mobile Chat layout SVG preview and phone-specific JSON specification\n- [x] Full-screen mobile conversation state with hidden navigation rail\n- [x] Chat header conversation-management menu SVG preview\n- [x] Chat header menu specification and README documentation
+- [x] Tablet Chat layout SVG preview\n- [x] Mobile Chat layout SVG preview and phone-specific JSON specification\n- [x] Mobile Profile, Projects, and Plugins SVG previews and JSON specifications\n- [x] Full-screen mobile conversation state with hidden navigation rail\n- [x] Chat header conversation-management menu SVG preview\n- [x] Chat header menu specification and README documentation
 - [x] Tablet Projects layout SVG preview
 - [x] Tablet Plugins layout SVG preview
 - [x] Plugins integration hub documented
