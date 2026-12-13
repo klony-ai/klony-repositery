@@ -1,41 +1,31 @@
 # KLONY Frontend
 
 <p align="center"><strong>One Workspace. Connected Intelligence.</strong></p>
-<p align="center">A focused two-panel workspace for communicating with AI agents.</p>
+<p align="center">A focused AI workspace for conversations, workflows, and connected tools.</p>
 
 ---
 
-## Interface Preview
+## Chat Tab Preview
 
-The layout uses three functional areas: a compact navigation rail, a conversation sidebar, and the main conversation workspace. There is no right-side information panel.
+<p align="center">
+  <img src="docs/images/tab-chats.svg" alt="KLONY Chat Tab — dark workspace with Profile, Chat, Workflow, and Plugin navigation" width="100%">
+</p>
 
-~~~text
-┌──────┬────────────────────────────┬──────────────────────────────────────────────┐
-│      │                            │                                              │
-│  K   │  KLONY                     │  Conversation title              Delete  ⋯  │
-│      │                            ├──────────────────────────────────────────────┤
-│  ◫   │  Search chats...       ＋  │                                              │
-│      │                            │                 KLONY AI                     │
-│  ◉   │  TODAY                     │                                              │
-│      │  ┌──────────────────────┐  │  Welcome. What would you like to work on?    │
-│  ◈   │  │ Explore NFT industry │  │                                              │
-│      │  │ NFT stands for...    │  │                                              │
-│  ⚙   │  └──────────────────────┘  │                         YOU                  │
-│      │                            │                                              │
-│      │  YESTERDAY                 │  Show me some NFT examples.                  │
-│      │  AI Help                   │                                              │
-│      │  Web3 Platform             │                 KLONY AI                     │
-│      │                            │  Here are a few examples...                  │
-│      │                            │                                              │
-│      │                            ├──────────────────────────────────────────────┤
-│      │                            │  ＋  Type a message...                  ➤    │
-│  ◐   │  Clear all chats           │                                              │
-│  ●   │                            │                                              │
-└──────┴────────────────────────────┴──────────────────────────────────────────────┘
-  58px          280px                         Flexible
-~~~
+The Chat tab is the primary conversation workspace. It combines a compact navigation rail, searchable chat history, and a focused conversation area. The interface uses a deep-black background with warm yellow accents. There is no right-side information panel.
 
-> Conceptual wireframe only. The final interface will be implemented in React and refined during development.
+> This SVG is a design preview, not a screenshot of a running application.
+
+## Main Navigation
+
+| Navigation item | Purpose |
+|---|---|
+| Profile | Account identity, avatar, and personal preferences |
+| Chat | AI conversations, chat history, and agent selection |
+| Workflow | Visual automation builder for connecting agents and tools |
+| Plugin | Browse, connect, and manage external integrations |
+| Settings | Application preferences and configuration |
+
+Settings and the theme toggle are placed at the bottom of the navigation rail.
 
 ## Layout Specification
 
@@ -43,17 +33,17 @@ The canonical layout configuration is maintained in [docs/design/klony-layout.js
 
 | Area | Specification |
 |---|---|
-| Navigation rail | 58px, fixed on the left |
-| Chat sidebar | 280px, conversation search and history |
+| Navigation rail | 76px, fixed on the left |
+| Chat sidebar | 330px, conversation search and history |
 | Conversation | Flexible width, occupies remaining space |
-| Conversation header | 56px |
-| Theme | Dark |
+| Conversation header | 66px |
+| Theme | Deep black with yellow accents |
 | Right panel | Removed |
-| Desktop | Two-panel workspace plus navigation rail |
+| Desktop | Navigation rail, chat sidebar, and conversation |
 | Tablet | Collapsible chat sidebar |
 | Mobile | Single active panel |
 
-## Core Interface Features
+## Core Chat Features
 
 - Conversation list grouped by date.
 - Search and new-chat actions.
@@ -76,19 +66,21 @@ These are planned choices and may evolve during implementation.
 
 ## Project Structure
 
-~~~text
+```text
 klony-repositery/
 ├── docs/
-│   └── design/
-│       └── klony-layout.json
+│   ├── design/
+│   │   └── klony-layout.json
+│   └── images/
+│       └── tab-chats.svg
 └── README.md
-~~~
+```
 
 ## Development Status
 
 - [x] Initial two-panel layout specification
 - [x] Responsive behavior defined
-- [x] Frontend README and wireframe
+- [x] Chat tab SVG design preview
 - [ ] React + Vite application scaffold
 - [ ] Navigation and chat sidebar
 - [ ] Conversation view and message composer
