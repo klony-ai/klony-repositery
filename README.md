@@ -5,13 +5,13 @@
 
 ---
 
-## Chat Tab Preview
+## Tablet Layout Preview
 
 <p align="center">
-  <img src="docs/images/tab-chats.svg" alt="KLONY Chat Tab — dark workspace with Profile, Chat, Workflow, and Plugin navigation" width="100%">
+  <img src="docs/images/tablet-chat-preview.svg" alt="KLONY tablet chat layout — dark workspace with Profile, Chat, Workflow, and Plugin navigation" width="100%">
 </p>
 
-The Chat tab is the primary conversation workspace. It combines a compact navigation rail, searchable chat history, and a focused conversation area. The interface uses a deep-black background with warm yellow accents. There is no right-side information panel.
+This preview documents the KLONY chat experience on tablet-sized screens. It combines a compact navigation rail, searchable chat history, and a focused conversation area. The interface uses a deep-black background with warm yellow accents. There is no right-side information panel.
 
 > This SVG is a design preview, not a screenshot of a running application.
 
@@ -72,7 +72,7 @@ klony-repositery/
 │   ├── design/
 │   │   └── klony-layout.json
 │   └── images/
-│       └── tab-chats.svg
+│       └── tablet-chat-preview.svg
 └── README.md
 ```
 
@@ -80,7 +80,7 @@ klony-repositery/
 
 - [x] Initial two-panel layout specification
 - [x] Responsive behavior defined
-- [x] Chat tab SVG design preview
+- [x] Tablet chat layout SVG preview
 - [ ] React + Vite application scaffold
 - [ ] Navigation and chat sidebar
 - [ ] Conversation view and message composer
