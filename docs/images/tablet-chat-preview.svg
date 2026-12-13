@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
 <title id="title">KLONY Tablet Chat Layout</title>
-<desc id="desc">KLONY tablet AI chat workspace with Profile, Chat, Workflow and Plugin navigation, chat history, and a conversation area. No right sidebar.</desc>
+<desc id="desc">KLONY tablet AI chat workspace with Profile, Chat, Projects and Plugins navigation, chat history, and a conversation area. Uses the shared black and gold tablet design system with no right sidebar.</desc>
 <defs>
   <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E2C17D"/><stop offset="1" stop-color="#F2C94C"/></linearGradient>
   <clipPath id="frame"><rect x="70" y="54" width="1300" height="792" rx="22"/></clipPath>
@@ -19,9 +19,9 @@
 <!-- Chat active -->
 <rect x="88" y="246" width="40" height="40" rx="11" fill="#F2C94C"/>
 <path d="M99 257h18a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-8l-6 5v-5h-4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2zM103 263h10M103 268h7" fill="none" stroke="#111" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<!-- Workflow -->
-<g fill="none" stroke="#AAA397" stroke-width="2" stroke-linejoin="round"><rect x="91" y="318" width="12" height="12" rx="3"/><rect x="113" y="344" width="12" height="12" rx="3"/><rect x="91" y="344" width="12" height="12" rx="3"/><path d="M103 324h10v26M103 350h10"/></g>
-<!-- Plugin -->
+<!-- Projects -->
+<g fill="none" stroke="#AAA397" stroke-width="2" stroke-linejoin="round"><rect x="91" y="321" width="34" height="27" rx="4"/><path d="M91 329h34M102 321v-4h12v4M103 336h10"/></g>
+<!-- Plugins -->
 <path d="M99 390h7v6a4 4 0 1 0 8 0v-6h7v10h-5a4 4 0 1 0 0 8h5v10h-10v-5a4 4 0 1 0-8 0v5H93v-10h5a4 4 0 1 0 0-8h-5v-10z" fill="none" stroke="#AAA397" stroke-width="2" stroke-linejoin="round"/>
 <!-- Bottom controls -->
 <circle cx="108" cy="774" r="11" fill="none" stroke="#AAA397" stroke-width="2"/><path d="M108 758v5M108 785v5M92 774h5M119 774h5" stroke="#AAA397" stroke-width="2" stroke-linecap="round"/>
