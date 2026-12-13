@@ -622,6 +622,299 @@
         "Use the existing tablet design tokens for color, typography, borders, and surfaces; do not introduce a separate palette.",
         "SVG content is a design preview and does not imply that application behavior is implemented."
       ]
+    },
+    "profile": {
+      "target": "mobile-phones",
+      "canvas": "390x844-reference",
+      "navigationRail": {
+        "width": 64,
+        "position": "left",
+        "style": "narrow-organic-curved-edge",
+        "background": "linear-gradient(#51421B,#11100D)",
+        "activeItem": {
+          "shape": "large-circle",
+          "background": "#F2C94C",
+          "iconColor": "#111111"
+        },
+        "inactiveItem": {
+          "shape": "circle",
+          "background": "#211D12",
+          "iconColor": "#F4EEE3"
+        },
+        "items": [
+          "profile",
+          "chat",
+          "projects",
+          "plugins"
+        ],
+        "bottomItems": [
+          "theme-toggle",
+          "settings"
+        ],
+        "logo": "original-klony-logo"
+      },
+      "navigationBehavior": {
+        "mode": "list-to-full-screen-detail",
+        "overview": "show-curved-left-navigation-rail",
+        "detail": "hide-global-navigation-rail-and-use-full-screen",
+        "detailBackAction": "header-back-action",
+        "preserveOverviewScrollPosition": true
+      },
+      "dimensions": {
+        "navigationRailWidth": 64,
+        "detailContent": "full-viewport-width",
+        "headerHeight": 64,
+        "safeArea": "respect-device-safe-areas"
+      },
+      "colorsReference": "designTokens.colors",
+      "styling": {
+        "background": "#050505",
+        "surface": "#171717",
+        "surfaceElevated": "#242424",
+        "accent": "#F2C94C",
+        "text": "#F4EEE3",
+        "mutedText": "#AAA397",
+        "border": "#292929"
+      },
+      "notes": [
+        "This is a phone-specific layout, not a scaled tablet layout.",
+        "The curved left navigation rail is visible on the module overview/list screen.",
+        "Opening a detail screen hides the global navigation rail and uses the full phone width.",
+        "The detail header back action returns to the previous overview and restores its scroll position.",
+        "Use the shared KLONY design tokens; do not introduce a separate mobile palette.",
+        "SVG content is a static design preview and does not imply that application behavior is implemented."
+      ],
+      "layout": "profile-overview-with-curved-left-navigation-rail + full-screen-account-section",
+      "overview": {
+        "title": "Profile",
+        "accountSummary": [
+          "avatar",
+          "display-name",
+          "username",
+          "account-type"
+        ],
+        "sections": [
+          "personal-information",
+          "security",
+          "subscription-and-usage",
+          "notifications",
+          "preferences",
+          "team-and-members"
+        ]
+      },
+      "detail": {
+        "defaultSection": "personal-information",
+        "header": {
+          "backAction": "return-to-profile-overview",
+          "showSectionTitle": true
+        },
+        "sections": "tablet.profile.accountSections"
+      },
+      "preview": "docs/images/mobile-profile-preview.svg"
+    },
+    "projects": {
+      "target": "mobile-phones",
+      "canvas": "390x844-reference",
+      "navigationRail": {
+        "width": 64,
+        "position": "left",
+        "style": "narrow-organic-curved-edge",
+        "background": "linear-gradient(#51421B,#11100D)",
+        "activeItem": {
+          "shape": "large-circle",
+          "background": "#F2C94C",
+          "iconColor": "#111111"
+        },
+        "inactiveItem": {
+          "shape": "circle",
+          "background": "#211D12",
+          "iconColor": "#F4EEE3"
+        },
+        "items": [
+          "profile",
+          "chat",
+          "projects",
+          "plugins"
+        ],
+        "bottomItems": [
+          "theme-toggle",
+          "settings"
+        ],
+        "logo": "original-klony-logo"
+      },
+      "navigationBehavior": {
+        "mode": "list-to-full-screen-detail",
+        "overview": "show-curved-left-navigation-rail",
+        "detail": "hide-global-navigation-rail-and-use-full-screen",
+        "detailBackAction": "header-back-action",
+        "preserveOverviewScrollPosition": true
+      },
+      "dimensions": {
+        "navigationRailWidth": 64,
+        "detailContent": "full-viewport-width",
+        "headerHeight": 64,
+        "safeArea": "respect-device-safe-areas"
+      },
+      "colorsReference": "designTokens.colors",
+      "styling": {
+        "background": "#050505",
+        "surface": "#171717",
+        "surfaceElevated": "#242424",
+        "accent": "#F2C94C",
+        "text": "#F4EEE3",
+        "mutedText": "#AAA397",
+        "border": "#292929"
+      },
+      "notes": [
+        "This is a phone-specific layout, not a scaled tablet layout.",
+        "The curved left navigation rail is visible on the module overview/list screen.",
+        "Opening a detail screen hides the global navigation rail and uses the full phone width.",
+        "The detail header back action returns to the previous overview and restores its scroll position.",
+        "Use the shared KLONY design tokens; do not introduce a separate mobile palette.",
+        "SVG content is a static design preview and does not imply that application behavior is implemented."
+      ],
+      "layout": "projects-list-with-curved-left-navigation-rail + full-screen-project-detail",
+      "overview": {
+        "title": "Projects",
+        "search": true,
+        "createProject": true,
+        "groups": [
+          "Your Projects"
+        ],
+        "projectItem": [
+          "name",
+          "projectType",
+          "statusIndicator"
+        ]
+      },
+      "detail": {
+        "header": {
+          "backAction": "return-to-projects-list",
+          "showProjectName": true,
+          "showEnvironmentStatus": true
+        },
+        "sections": [
+          "project-status",
+          "domains",
+          "latest-deployment",
+          "source-code",
+          "domains-and-ssl",
+          "hosting-and-vps",
+          "deployments",
+          "recent-activity"
+        ]
+      },
+      "preview": "docs/images/mobile-projects-preview.svg"
+    },
+    "plugins": {
+      "target": "mobile-phones",
+      "canvas": "390x844-reference",
+      "navigationRail": {
+        "width": 64,
+        "position": "left",
+        "style": "narrow-organic-curved-edge",
+        "background": "linear-gradient(#51421B,#11100D)",
+        "activeItem": {
+          "shape": "large-circle",
+          "background": "#F2C94C",
+          "iconColor": "#111111"
+        },
+        "inactiveItem": {
+          "shape": "circle",
+          "background": "#211D12",
+          "iconColor": "#F4EEE3"
+        },
+        "items": [
+          "profile",
+          "chat",
+          "projects",
+          "plugins"
+        ],
+        "bottomItems": [
+          "theme-toggle",
+          "settings"
+        ],
+        "logo": "original-klony-logo"
+      },
+      "navigationBehavior": {
+        "mode": "list-to-full-screen-detail",
+        "overview": "show-curved-left-navigation-rail",
+        "detail": "hide-global-navigation-rail-and-use-full-screen",
+        "detailBackAction": "header-back-action",
+        "preserveOverviewScrollPosition": true
+      },
+      "dimensions": {
+        "navigationRailWidth": 64,
+        "detailContent": "full-viewport-width",
+        "headerHeight": 64,
+        "safeArea": "respect-device-safe-areas"
+      },
+      "colorsReference": "designTokens.colors",
+      "styling": {
+        "background": "#050505",
+        "surface": "#171717",
+        "surfaceElevated": "#242424",
+        "accent": "#F2C94C",
+        "text": "#F4EEE3",
+        "mutedText": "#AAA397",
+        "border": "#292929"
+      },
+      "notes": [
+        "This is a phone-specific layout, not a scaled tablet layout.",
+        "The curved left navigation rail is visible on the module overview/list screen.",
+        "Opening a detail screen hides the global navigation rail and uses the full phone width.",
+        "The detail header back action returns to the previous overview and restores its scroll position.",
+        "Use the shared KLONY design tokens; do not introduce a separate mobile palette.",
+        "SVG content is a static design preview and does not imply that application behavior is implemented."
+      ],
+      "layout": "plugins-directory-with-curved-left-navigation-rail + full-screen-integration-detail",
+      "overview": {
+        "title": "Plugins",
+        "search": true,
+        "filters": [
+          "all",
+          "connected",
+          "available"
+        ],
+        "sections": [
+          "connected-integrations",
+          "available-integrations"
+        ],
+        "services": {
+          "connected": [
+            "Telegram",
+            "Gmail",
+            "GitHub",
+            "WhatsApp"
+          ],
+          "available": [
+            "Google Drive",
+            "Discord",
+            "Notion",
+            "Google Calendar"
+          ]
+        }
+      },
+      "detail": {
+        "header": {
+          "backAction": "return-to-plugins-directory",
+          "showIntegrationName": true,
+          "showConnectionStatus": true
+        },
+        "sections": [
+          "integration-summary",
+          "permissions",
+          "manage-connection"
+        ],
+        "actions": [
+          "connect",
+          "reconnect",
+          "disconnect",
+          "review-permissions"
+        ],
+        "accessPrinciple": "least-privilege-per-integration"
+      },
+      "preview": "docs/images/mobile-plugins-preview.svg"
     }
   }
 }
