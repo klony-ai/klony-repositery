@@ -10,7 +10,7 @@
 ### Profile
 
 <p align="center">
-  <img src="https://github.com/klony-ai/klony-repositery/blob/main/profile/images/personal-information.svg?raw=true" alt="KLONY Profile Personal Information tablet preview" width="100%">
+  <img src="profile/images/personal-information.svg" alt="KLONY Profile Personal Information tablet preview" width="100%">
 </p>
 
 Profile has a dedicated documentation area containing all six Profile screens, their SVG previews, and design specifications.
