@@ -1,19 +1,29 @@
 # KLONY Frontend
 
 <p align="center"><strong>One Workspace. Connected Intelligence.</strong></p>
-<p align="center">A focused AI workspace for conversations, workflows, and connected tools.</p>
+<p align="center">A focused AI workspace for conversations, project management, and connected tools.</p>
 
 ---
 
-## Tablet Layout Preview
+## Tablet Layout Previews
+
+### Chat
 
 <p align="center">
-  <img src="docs/images/tablet-chat-preview.svg" alt="KLONY tablet chat layout — dark workspace with Profile, Chat, Workflow, and Plugin navigation" width="100%">
+  <img src="docs/images/tablet-chat-preview.svg" alt="KLONY tablet Chat layout with Profile, Chat, Projects, and Plugins navigation" width="100%">
 </p>
 
-This preview documents the KLONY chat experience on tablet-sized screens. It combines a compact navigation rail, searchable chat history, and a focused conversation area. The interface uses a deep-black background with warm yellow accents. There is no right-side information panel.
+The tablet Chat preview uses the shared KLONY workspace frame: a compact navigation rail, a searchable conversation sidebar, and a focused conversation area. It uses a deep-black background, warm yellow accents, and no right-side information panel.
 
-> This SVG is a design preview, not a screenshot of a running application.
+### Projects
+
+<p align="center">
+  <img src="docs/images/tablet-projects-preview.svg" alt="KLONY tablet Projects layout with project list, overview, resources, and recent activity" width="100%">
+</p>
+
+The tablet Projects preview reuses the same navigation rail, sidebar dimensions, typography, colors, spacing, and content frame as Chat. Only the contextual sidebar and main content change. The Projects workspace is intended to manage web applications, DApps, mobile applications, and backend services.
+
+> These SVG files are design previews, not screenshots of a running application.
 
 ## Main Navigation
 
@@ -21,11 +31,30 @@ This preview documents the KLONY chat experience on tablet-sized screens. It com
 |---|---|
 | Profile | Account identity, avatar, and personal preferences |
 | Chat | AI conversations, chat history, and agent selection |
-| Workflow | Visual automation builder for connecting agents and tools |
-| Plugin | Browse, connect, and manage external integrations |
+| Projects | Manage applications and services, including source code, domains, hosting, deployments, and project operations |
+| Plugins | Browse, connect, and manage external integrations |
 | Settings | Application preferences and configuration |
 
 Settings and the theme toggle are placed at the bottom of the navigation rail.
+
+## Projects Workspace
+
+Projects provides a dedicated workspace for each application or service created by the user. The tablet layout keeps the same two-panel structure as Chat: the shared navigation rail, a contextual Projects sidebar, and a flexible main content area.
+
+Project management areas include:
+
+- **Overview** — project status and a summary of connected resources.
+- **Source Code** — GitHub repository and source-code connection.
+- **Domains & SSL** — domain, DNS, subdomain, and certificate management.
+- **Hosting & VPS** — connect hosting infrastructure and VPS instances.
+- **Deployments** — build, deploy, release, and rollback workflows.
+- **Environment** — environment variables and application configuration.
+- **Database** — project database resources.
+- **Monitoring** — service health, resource usage, uptime, logs, and errors.
+- **Backups** — backup and restore management.
+- **Recent Activity** — a chronological view of project operations.
+
+These are planned workspace capabilities; their presence in the design does not imply that the underlying integrations are already implemented.
 
 ## Layout Specification
 
@@ -34,14 +63,17 @@ The canonical layout configuration is maintained in [docs/design/klony-layout.js
 | Area | Specification |
 |---|---|
 | Navigation rail | 76px, fixed on the left |
-| Chat sidebar | 330px, conversation search and history |
-| Conversation | Flexible width, occupies remaining space |
-| Conversation header | 66px |
-| Theme | Deep black with yellow accents |
-| Right panel | Removed |
-| Desktop | Navigation rail, chat sidebar, and conversation |
-| Tablet | Collapsible chat sidebar |
-| Mobile | Single active panel |
+| Contextual sidebar | 330px; contains chat history or the project list |
+| Main content | Flexible width, occupies the remaining space |
+| Main header | 66px |
+| Theme | Deep black with warm yellow accents |
+| Right panel | None |
+| Desktop | Navigation rail, contextual sidebar, and main content |
+| Tablet landscape | Shared navigation rail and contextual sidebar; sidebar can collapse when space is constrained |
+| Tablet portrait | Shared navigation rail with a collapsible contextual sidebar |
+| Mobile | Single active panel with contextual navigation |
+
+Chat and Projects share the same design tokens and structural dimensions to keep navigation and workspace transitions consistent.
 
 ## Core Chat Features
 
@@ -72,18 +104,23 @@ klony-repositery/
 │   ├── design/
 │   │   └── klony-layout.json
 │   └── images/
-│       └── tablet-chat-preview.svg
+│       ├── tablet-chat-preview.svg
+│       └── tablet-projects-preview.svg
 └── README.md
 ```
 
 ## Development Status
 
-- [x] Initial two-panel layout specification
-- [x] Responsive behavior defined
-- [x] Tablet chat layout SVG preview
+- [x] Shared navigation and workspace design specification
+- [x] Shared design tokens for Chat and Projects
+- [x] Responsive behavior defined for desktop and tablet
+- [x] Tablet Chat layout SVG preview
+- [x] Tablet Projects layout SVG preview
+- [x] Projects navigation and workspace documented
 - [ ] React + Vite application scaffold
-- [ ] Navigation and chat sidebar
+- [ ] Navigation and contextual sidebars
 - [ ] Conversation view and message composer
+- [ ] Projects workspace and project detail views
 - [ ] Streaming API integration
 - [ ] WebSocket connection
 - [ ] Responsive interaction testing
