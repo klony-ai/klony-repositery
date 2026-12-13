@@ -3,7 +3,7 @@
     "name": "KLONY",
     "layout": "two-panel-workspace",
     "theme": "dark",
-    "description": "Consistent workspace shared by Chat, Projects, and Plugins. No right information panel.",
+    "description": "Consistent workspace shared by Profile, Chat, Projects, and Plugins. No right information panel.",
     "responsive": {
       "desktop": "navigation-rail + contextual-sidebar + main-content",
       "tablet": "navigation-rail + contextual-sidebar + main-content; sidebar may collapse when space is constrained",
@@ -273,6 +273,104 @@
         "portrait": "navigation-rail-with-collapsible-plugins-sidebar"
       },
       "preview": "docs/images/tablet-plugins-preview.svg"
+    },
+    "profile": {
+      "layout": "navigation-rail + profile-sidebar + account-content",
+      "navigationRailWidth": 76,
+      "sidebar": {
+        "width": 330,
+        "title": "Profile",
+        "accountSummary": [
+          "avatar",
+          "display-name",
+          "username",
+          "account-type"
+        ],
+        "sections": [
+          "personal-information",
+          "security",
+          "subscription-and-usage",
+          "notifications",
+          "preferences",
+          "team-and-members"
+        ],
+        "activeBackground": "#24211A",
+        "activeBorder": "#6B5724",
+        "footer": "account-status"
+      },
+      "main": {
+        "width": "flexible",
+        "headerHeight": 66,
+        "header": {
+          "title": "Personal Information",
+          "actions": [
+            "edit-profile"
+          ]
+        },
+        "sections": {
+          "profileSummary": [
+            "avatar",
+            "display-name",
+            "username",
+            "account-type"
+          ],
+          "basicDetails": [
+            "display-name",
+            "username",
+            "email",
+            "website",
+            "bio"
+          ],
+          "actions": [
+            "change-avatar",
+            "save-changes"
+          ]
+        }
+      },
+      "accountSections": {
+        "personalInformation": [
+          "avatar",
+          "display-name",
+          "username",
+          "email",
+          "website",
+          "bio"
+        ],
+        "security": [
+          "password",
+          "two-factor-authentication",
+          "active-sessions"
+        ],
+        "subscriptionAndUsage": [
+          "current-plan",
+          "ai-usage",
+          "billing-history"
+        ],
+        "notifications": [
+          "email-notifications",
+          "workspace-notifications"
+        ],
+        "preferences": [
+          "language",
+          "appearance-preferences",
+          "regional-settings"
+        ],
+        "teamAndMembers": [
+          "workspace-members",
+          "roles",
+          "access-management"
+        ]
+      },
+      "responsive": {
+        "landscape": "keep-navigation-rail-and-330px-profile-sidebar",
+        "constrainedWidth": "collapsible-profile-sidebar",
+        "portrait": "navigation-rail-with-collapsible-profile-sidebar"
+      },
+      "notes": [
+        "Theme toggle remains in the shared navigation rail and is not duplicated in Profile.",
+        "Account data shown in the SVG is illustrative placeholder content."
+      ],
+      "preview": "docs/images/tablet-profile-preview.svg"
     }
   }
 }
