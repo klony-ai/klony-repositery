@@ -15,17 +15,9 @@
 
 The tablet Profile preview uses the shared workspace frame for account identity and personal settings. Its sections cover personal information, security, subscription and usage, notifications, preferences, and team management. The theme toggle remains in the shared navigation rail.
 
-### Profile subpage previews
+Profile has its own detailed documentation and six dedicated tablet SVG previews:
 
-Each Profile section has its own dedicated SVG preview using the same tablet frame and navigation:
-
-- [Security](docs/images/tablet-security-preview.svg) — password, two-factor authentication, active sessions, and device access.
-- [Subscription & Usage](docs/images/tablet-subscription-usage-preview.svg) — current plan, AI credits, usage breakdown, limits, and billing.
-- [Notifications](docs/images/tablet-notifications-preview.svg) — email delivery and notification categories for security, projects, deployments, and AI agents.
-- [Preferences](docs/images/tablet-preferences-preview.svg) — language, time zone, date/time formats, AI defaults, workspace, and accessibility.
-- [Team & Members](docs/images/tablet-team-members-preview.svg) — workspace members, roles, pending invitations, and access management.
-
-These are illustrative design previews. Example sessions, usage values, member names, and notification states are not live account data.
+- [Open Profile documentation](profile/README.md) — view all Profile screens, specifications, and design notes.
 
 ### Chat
 
@@ -159,12 +151,16 @@ klony-repositery/
 │   ├── design/
 │   │   └── klony-layout.json
 │   └── images/
-│       ├── tablet-profile-preview.svg
-│       ├── tablet-security-preview.svg
-│       ├── tablet-subscription-usage-preview.svg
-│       ├── tablet-notifications-preview.svg
-│       ├── tablet-preferences-preview.svg
-│       ├── tablet-team-members-preview.svg
+│       └── ...
+├── profile/
+│   ├── README.md
+│   └── images/
+│       ├── personal-information.svg
+│       ├── security.svg
+│       ├── subscription-usage.svg
+│       ├── notifications.svg
+│       ├── preferences.svg
+│       └── team-members.svg
 │       ├── tablet-chat-preview.svg
 │       └── tablet-projects-preview.svg
 └── README.md
@@ -176,12 +172,8 @@ klony-repositery/
 - [x] Shared design tokens for Profile, Chat, Projects, and Plugins
 - [x] Responsive behavior defined for desktop and tablet
 - [x] Tablet Profile layout SVG preview
-- [x] Profile account workspace documented
-- [x] Tablet Security layout SVG preview
-- [x] Tablet Subscription & Usage layout SVG preview
-- [x] Tablet Notifications layout SVG preview
-- [x] Tablet Preferences layout SVG preview
-- [x] Tablet Team & Members layout SVG preview
+- [x] Profile documentation separated into `profile/README.md`
+- [x] Six dedicated Profile tablet SVG previews documented
 - [x] Tablet Chat layout SVG preview
 - [x] Tablet Projects layout SVG preview
 - [x] Tablet Plugins layout SVG preview
