@@ -113,7 +113,65 @@
           "actions": [
             "delete",
             "more"
-          ]
+          ],
+          "moreMenu": {
+            "trigger": "header-more-button",
+            "presentation": "compact-popover",
+            "alignment": "top-right",
+            "title": "Chat Management",
+            "items": [
+              {
+                "id": "new-chat",
+                "label": "New Chat",
+                "icon": "plus",
+                "action": "create-conversation",
+                "emphasis": "primary"
+              },
+              {
+                "id": "search-chats",
+                "label": "Search Chats",
+                "icon": "search",
+                "action": "open-chat-search"
+              },
+              {
+                "id": "pinned-chats",
+                "label": "Pinned Chats",
+                "icon": "pin",
+                "action": "open-pinned-chats"
+              },
+              {
+                "id": "archived-chats",
+                "label": "Archived Chats",
+                "icon": "archive",
+                "action": "open-archived-chats"
+              },
+              {
+                "id": "chat-folders",
+                "label": "Chat Folders",
+                "icon": "folder",
+                "action": "open-chat-folders",
+                "status": "planned"
+              },
+              {
+                "id": "delete-all-chats",
+                "label": "Delete All Chats",
+                "icon": "trash-2",
+                "action": "confirm-delete-all-chats",
+                "destructive": true,
+                "requiresConfirmation": true
+              }
+            ],
+            "styling": {
+              "background": "#171717",
+              "border": "#393939",
+              "accent": "#F2C94C",
+              "text": "#F4EEE3",
+              "destructive": "#EF7777",
+              "radius": 14
+            },
+            "preview": "docs/images/chat-header-menu.svg",
+            "note": "Design specification only; menu actions require application implementation."
+          }
         },
         "messages": {
           "assistantBackground": "#242424",
