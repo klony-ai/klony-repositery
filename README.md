@@ -5,6 +5,18 @@
 
 ---
 
+## Official KLONY Brand Logo
+
+The original KLONY mark supplied for this project is stored as a reusable vector asset. It is used in the workspace SVG previews so the mobile and tablet concepts share the same brand identity.
+
+<p align="center">
+  <img src="assets/klony-logo.svg" alt="Official KLONY logo mark" width="120">
+</p>
+
+- Source asset: [assets/klony-logo.svg](assets/klony-logo.svg)
+- Logo colors: charcoal `#2F2E2D` and warm gold `#D3B06F`.
+- The logo is embedded as vector paths in the SVG previews so they do not depend on an external image URL when rendered.
+
 ## Tablet Layout Previews
 
 ### Profile
