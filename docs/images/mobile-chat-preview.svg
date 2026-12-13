@@ -51,17 +51,19 @@
 <rect x="464" y="24" width="414" height="932" rx="48" fill="#101010" stroke="#55514A" stroke-width="2"/>
 <g clip-path="url(#right)">
 <rect x="470" y="30" width="402" height="920" fill="#050505"/>
-<path d="M470 30h105c-24 30-31 66-31 112v612c0 76 10 135 35 196H470z" fill="url(#rail)"/>
-<path d="M575 30c-54 36-54 80-54 124v650c0 63 16 112 58 146" fill="none" stroke="#8C7026" stroke-opacity=".22" stroke-width="1.5"/>
+
+
 <text x="496" y="70" fill="#AAA397" font-family="Arial,sans-serif" font-size="12">9:41</text>
 <g fill="#F4EEE3"><rect x="796" y="53" width="4" height="10" rx="1"/><rect x="803" y="49" width="4" height="14" rx="1"/><rect x="810" y="45" width="4" height="18" rx="1"/><rect x="824" y="49" width="22" height="13" rx="3" fill="none" stroke="#F4EEE3" stroke-width="1.5"/><rect x="847" y="53" width="2" height="5" rx="1"/></g>
-<circle cx="516" cy="126" r="23" fill="url(#gold)"/><text x="516" y="134" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#111">K</text>
+
 <circle cx="527" cy="267" r="32" fill="url(#gold)" filter="url(#shadow)"/><path d="M513 255h27a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4h-13l-8 7v-7h-6a4 4 0 0 1-4-4v-14a4 4 0 0 1 4-4z" fill="#111"/>
 <circle cx="527" cy="385" r="23" fill="#211D12" stroke="#6A5726"/><circle cx="527" cy="379" r="7" fill="none" stroke="#F4EEE3" stroke-width="2"/><path d="M514 398c2-9 7-13 13-13s11 4 13 13" fill="none" stroke="#F4EEE3" stroke-width="2" stroke-linecap="round"/>
 <circle cx="527" cy="490" r="23" fill="#211D12" stroke="#6A5726"/><path d="M515 482h24v19h-24zM515 482l5-6h14l5 6" fill="none" stroke="#F4EEE3" stroke-width="2" stroke-linejoin="round"/>
 <circle cx="527" cy="595" r="23" fill="#211D12" stroke="#6A5726"/><path d="M520 584h7v6a4 4 0 1 0 8 0v-6h7v10h-5a4 4 0 1 0 0 8h5v10h-10v-5a4 4 0 1 0-8 0v5h-8v-10h5a4 4 0 1 0 0-8h-5v-10z" fill="none" stroke="#F4EEE3" stroke-width="1.8" stroke-linejoin="round"/>
 <circle cx="527" cy="850" r="22" fill="#171717" stroke="#6A5726"/><path d="M527 837a13 13 0 1 0 13 13" fill="none" stroke="#F2C94C" stroke-width="2"/><circle cx="527" cy="850" r="5" fill="#F2C94C"/>
 <circle cx="527" cy="911" r="22" fill="#171717"/><path d="M527 899l3 3 4-1 2 4-2 4 2 4-4 3-5-1-3 3-4-3v-5l-3-3 3-4 5-1z" fill="none" stroke="#C9C1B4" stroke-width="1.7"/>
+<!-- Detail Chat is full-screen: global navigation rail is hidden. -->
+<g transform="translate(-100 0)">
 <!-- conversation header -->
 <path d="M575 91h297" stroke="#202020"/>
 <path d="M606 111l-9 9 9 9M597 120h18" fill="none" stroke="#F4EEE3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -81,14 +83,15 @@
 <g fill="#171717" stroke="#393939"><circle cx="647" cy="535" r="16"/><circle cx="690" cy="535" r="16"/><circle cx="733" cy="535" r="16"/><circle cx="776" cy="535" r="16"/></g>
 <g fill="none" stroke="#C9C1B4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="640" y="528" width="12" height="14" rx="2"/><path d="M644 525h12v14"/><path d="M684 529v12m-5-5l5 5 5-5"/><path d="M729 541l10-10M731 531h8v8"/><circle cx="772" cy="531" r="3"/><circle cx="780" cy="539" r="3"/><path d="M775 533l4 4"/></g>
 <!-- composer -->
-<rect x="594" y="854" width="260" height="62" rx="31" fill="#171717" stroke="#393939" stroke-width="1.5"/>
+<rect x="494" y="854" width="360" height="62" rx="31" fill="#171717" stroke="#393939" stroke-width="1.5"/>
 <path d="M620 881l12-12a6 6 0 0 1 8 8l-13 13a4 4 0 0 1-6-6l12-12" fill="none" stroke="#C9C1B4" stroke-width="2" stroke-linecap="round"/>
 <text x="653" y="890" fill="#AAA397" font-family="Arial,sans-serif" font-size="13">Ketik pesan...</text>
 <path d="M800 875v15a7 7 0 0 1-14 0v-15a4 4 0 0 1 8 0v15" fill="none" stroke="#C9C1B4" stroke-width="1.7" stroke-linecap="round"/>
 <circle cx="831" cy="885" r="23" fill="url(#gold)"/><path d="M822 875l15 10-15 10v-20z" fill="#111"/>
 </g>
+</g>
 <rect x="22" y="24" width="414" height="932" rx="48" fill="none" stroke="#55514A" stroke-width="2"/>
 <rect x="464" y="24" width="414" height="932" rx="48" fill="none" stroke="#55514A" stroke-width="2"/>
 <text x="229" y="974" text-anchor="middle" fill="#AAA397" font-family="Arial,sans-serif" font-size="12" letter-spacing="1">MOBILE CHAT LIST</text>
-<text x="671" y="974" text-anchor="middle" fill="#AAA397" font-family="Arial,sans-serif" font-size="12" letter-spacing="1">ACTIVE CONVERSATION</text>
+<text x="671" y="974" text-anchor="middle" fill="#AAA397" font-family="Arial,sans-serif" font-size="12" letter-spacing="1">ACTIVE CONVERSATION · FULL SCREEN</text>
 </svg>
