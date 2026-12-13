@@ -23,6 +23,14 @@ The tablet Chat preview uses the shared KLONY workspace frame: a compact navigat
 
 The tablet Projects preview reuses the same navigation rail, sidebar dimensions, typography, colors, spacing, and content frame as Chat. Only the contextual sidebar and main content change. The Projects workspace is intended to manage web applications, DApps, mobile applications, and backend services.
 
+### Plugins
+
+<p align="center">
+  <img src="docs/images/tablet-plugins-preview.svg" alt="KLONY tablet Plugins integration hub with connected services, available integrations, and permission management" width="100%">
+</p>
+
+The tablet Plugins preview uses the same shared workspace frame. Plugins is the global integrations hub for connecting services such as WhatsApp, Telegram, Gmail, GitHub, Google Drive, and other tools. Connected services can be made available to Chat, AI agents, and Projects according to their granted permissions.
+
 > These SVG files are design previews, not screenshots of a running application.
 
 ## Main Navigation
@@ -36,6 +44,20 @@ The tablet Projects preview reuses the same navigation rail, sidebar dimensions,
 | Settings | Application preferences and configuration |
 
 Settings and the theme toggle are placed at the bottom of the navigation rail.
+
+## Plugins Workspace
+
+Plugins is the global integration center for connecting and managing external services. It includes:
+
+- **All Integrations** — browse connected and available services.
+- **Connected** — review active connections and their status.
+- **Available** — discover services that can be connected.
+- **Manage Accounts** — reconnect or disconnect accounts and review access.
+- **Permissions** — configure the access granted to each integration, such as read, send, manage, or write, where supported by the provider.
+
+Authentication is provider-specific. Depending on the service, a connection may use OAuth, a bot token, a QR-based flow, or another supported authorization method. Integrations should follow least-privilege access and allow users to revoke access. A connected integration may be shared with Chat, AI agents, and Projects only within its granted permissions.
+
+These are planned workspace capabilities; their presence in the design does not imply that the underlying integrations are already implemented.
 
 ## Projects Workspace
 
@@ -73,7 +95,7 @@ The canonical layout configuration is maintained in [docs/design/klony-layout.js
 | Tablet portrait | Shared navigation rail with a collapsible contextual sidebar |
 | Mobile | Single active panel with contextual navigation |
 
-Chat and Projects share the same design tokens and structural dimensions to keep navigation and workspace transitions consistent.
+Chat, Projects, and Plugins share the same design tokens and structural dimensions to keep navigation and workspace transitions consistent.
 
 ## Core Chat Features
 
@@ -116,6 +138,8 @@ klony-repositery/
 - [x] Responsive behavior defined for desktop and tablet
 - [x] Tablet Chat layout SVG preview
 - [x] Tablet Projects layout SVG preview
+- [x] Tablet Plugins layout SVG preview
+- [x] Plugins integration hub documented
 - [x] Projects navigation and workspace documented
 - [ ] React + Vite application scaffold
 - [ ] Navigation and contextual sidebars
