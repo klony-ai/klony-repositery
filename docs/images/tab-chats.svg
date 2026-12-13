@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">KLONY Chat Tab</title>
+<desc id="desc">KLONY dark AI chat workspace with Profile, Chat, Workflow and Plugin navigation, chat history, and a conversation area. No right sidebar.</desc>
+<defs>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E2C17D"/><stop offset="1" stop-color="#F2C94C"/></linearGradient>
+  <clipPath id="frame"><rect x="70" y="54" width="1300" height="792" rx="22"/></clipPath>
+</defs>
+<rect width="1440" height="900" fill="#000"/>
+<rect x="58" y="42" width="1324" height="816" rx="26" fill="#101010"/>
+<g clip-path="url(#frame)">
+<rect x="70" y="54" width="1300" height="792" fill="#050505"/>
+<!-- Navigation rail -->
+<rect x="70" y="54" width="76" height="792" fill="#000"/>
+<circle cx="108" cy="98" r="22" fill="url(#gold)"/>
+<text x="108" y="106" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#111">K</text>
+<!-- Profile -->
+<circle cx="108" cy="190" r="9" fill="none" stroke="#AAA397" stroke-width="2"/>
+<path d="M91 216c2-9 9-14 17-14s15 5 17 14" fill="none" stroke="#AAA397" stroke-width="2" stroke-linecap="round"/>
+<!-- Chat active -->
+<rect x="88" y="246" width="40" height="40" rx="11" fill="#F2C94C"/>
+<path d="M99 257h18a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-8l-6 5v-5h-4a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2zM103 263h10M103 268h7" fill="none" stroke="#111" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<!-- Workflow -->
+<g fill="none" stroke="#AAA397" stroke-width="2" stroke-linejoin="round"><rect x="91" y="318" width="12" height="12" rx="3"/><rect x="113" y="344" width="12" height="12" rx="3"/><rect x="91" y="344" width="12" height="12" rx="3"/><path d="M103 324h10v26M103 350h10"/></g>
+<!-- Plugin -->
+<path d="M99 390h7v6a4 4 0 1 0 8 0v-6h7v10h-5a4 4 0 1 0 0 8h5v10h-10v-5a4 4 0 1 0-8 0v5H93v-10h5a4 4 0 1 0 0-8h-5v-10z" fill="none" stroke="#AAA397" stroke-width="2" stroke-linejoin="round"/>
+<!-- Bottom controls -->
+<circle cx="108" cy="774" r="11" fill="none" stroke="#AAA397" stroke-width="2"/><path d="M108 758v5M108 785v5M92 774h5M119 774h5" stroke="#AAA397" stroke-width="2" stroke-linecap="round"/>
+<rect x="91" y="807" width="34" height="26" rx="7" fill="#171717"/><path d="M105 814l-6 6 6 6M99 820h13" fill="none" stroke="#AAA397" stroke-width="2" stroke-linecap="round"/>
+<!-- Chat sidebar -->
+<rect x="146" y="54" width="330" height="792" fill="#080808"/><path d="M476 54v792" stroke="#202020"/>
+<text x="174" y="103" fill="#F4EEE3" font-family="Arial,sans-serif" font-size="21" font-weight="700">Chats</text>
+<rect x="240" y="81" width="32" height="25" rx="12" fill="#51421B"/><text x="256" y="98" text-anchor="middle" fill="#FFE58A" font-family="Arial,sans-serif" font-size="12" font-weight="700">24</text>
+<circle cx="440" cy="94" r="2" fill="#AAA397"/><circle cx="448" cy="94" r="2" fill="#AAA397"/><circle cx="456" cy="94" r="2" fill="#AAA397"/>
+<rect x="170" y="126" width="250" height="46" rx="11" fill="#292825"/><circle cx="193" cy="149" r="7" fill="none" stroke="#AAA397" stroke-width="1.8"/><path d="M198 154l5 5" stroke="#AAA397" stroke-width="1.8" stroke-linecap="round"/>
+<text x="211" y="154" fill="#AAA397" font-family="Arial,sans-serif" font-size="13">Search conversations</text>
+<rect x="426" y="126" width="34" height="46" rx="10" fill="#F2C94C"/><path d="M437 151l10-10M440 141h7v7" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="172" y="208" fill="#AAA397" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.3">TODAY</text>
+<rect x="162" y="222" width="298" height="100" rx="12" fill="#171717"/>
+<text x="180" y="251" fill="#F4EEE3" font-family="Arial,sans-serif" font-size="15" font-weight="600">Explore NFT industry</text><text x="440" y="251" text-anchor="end" fill="#B7B0A3" font-family="Arial,sans-serif" font-size="11">12 Mar</text>
+<text x="180" y="279" fill="#C1BAAD" font-family="Arial,sans-serif" font-size="12">NFT stands for non-fungible token,</text><text x="180" y="298" fill="#C1BAAD" font-family="Arial,sans-serif" font-size="12">a unique digital asset verified...</text>
+<text x="172" y="357" fill="#AAA397" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.3">YESTERDAY</text>
+<g font-family="Arial,sans-serif"><text x="180" y="394" fill="#E6E6E9" font-size="14" font-weight="600">AI Help in the design process</text><text x="440" y="394" text-anchor="end" fill="#B7B0A3" font-size="11">11 Mar</text><text x="180" y="419" fill="#B7B0A3" font-size="12">Artificial intelligence can play a role...</text><path d="M170 440h278" stroke="#202020"/>
+<text x="180" y="478" fill="#E6E6E9" font-size="14" font-weight="600">What is a Web3 platform?</text><text x="440" y="478" text-anchor="end" fill="#B7B0A3" font-size="11">10 Mar</text><text x="180" y="503" fill="#B7B0A3" font-size="12">Web3 is built on blockchain technology...</text><path d="M170 524h278" stroke="#202020"/>
+<text x="180" y="562" fill="#E6E6E9" font-size="14" font-weight="600">Examples of social media...</text><text x="440" y="562" text-anchor="end" fill="#B7B0A3" font-size="11">09 Mar</text><text x="180" y="587" fill="#B7B0A3" font-size="12">There are many social media management...</text><path d="M170 608h278" stroke="#202020"/>
+<text x="180" y="646" fill="#E6E6E9" font-size="14" font-weight="600">Create user friendly ERP dashboard</text><text x="440" y="646" text-anchor="end" fill="#B7B0A3" font-size="11">08 Mar</text><text x="180" y="671" fill="#B7B0A3" font-size="12">Careful planning and consideration...</text></g>
+<rect x="166" y="786" width="290" height="42" rx="10" fill="#171717"/><path d="M188 800l12 12m0-12l-12 12" stroke="#AAA397" stroke-width="1.8" stroke-linecap="round"/><text x="316" y="812" text-anchor="middle" fill="#C5C5CB" font-family="Arial,sans-serif" font-size="13">Clear all chats</text>
+<!-- Main conversation -->
+<rect x="477" y="54" width="893" height="66" fill="#141414"/><path d="M477 120h893" stroke="#202020"/>
+<circle cx="512" cy="87" r="9" fill="none" stroke="#C8C0B3" stroke-width="1.8"/><text x="536" y="94" fill="#F0F0F3" font-family="Arial,sans-serif" font-size="17" font-weight="600">Explore NFT industry</text><path d="M1300 80l12 12m0-12l-12 12" fill="none" stroke="#C1B9AC" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="526" cy="160" r="18" fill="#F2C94C"/><text x="526" y="165" text-anchor="middle" fill="#111" font-family="Arial,sans-serif" font-size="12" font-weight="700">Y</text><text x="557" y="157" fill="#C9C1B4" font-family="Arial,sans-serif" font-size="12">You · 12 Mar</text><text x="557" y="183" fill="#F4EEE3" font-family="Arial,sans-serif" font-size="15">Tell me what is NFT?</text>
+<rect x="510" y="218" width="824" height="164" rx="15" fill="#292824"/><circle cx="548" cy="257" r="19" fill="url(#gold)"/><text x="548" y="264" text-anchor="middle" fill="#111" font-family="Arial,sans-serif" font-size="18" font-weight="700">K</text><text x="581" y="253" fill="#D4CCBF" font-family="Arial,sans-serif" font-size="12">KLONY AI</text>
+<text x="581" y="284" fill="#EEE8DC" font-family="Arial,sans-serif" font-size="14">NFT stands for non-fungible token, which is a unique digital asset that is verified on a blockchain</text><text x="581" y="309" fill="#EEE8DC" font-family="Arial,sans-serif" font-size="14">network. Unlike fungible assets like Bitcoin, which can be exchanged one for another, each NFT is</text><text x="581" y="334" fill="#EEE8DC" font-family="Arial,sans-serif" font-size="14">unique and cannot be exchanged for another NFT on a one-to-one basis.</text>
+<g fill="none" stroke="#C1B9AC" stroke-width="1.8"><path d="M1285 244l8 8-8 8-8-8zM1314 245l8 8-8 8-8-8z"/></g>
+<rect x="510" y="411" width="824" height="92" rx="15" fill="#171717"/><circle cx="548" cy="451" r="18" fill="#F2C94C"/><text x="548" y="456" text-anchor="middle" fill="#111" font-family="Arial,sans-serif" font-size="12" font-weight="700">Y</text><text x="581" y="446" fill="#C9C1B4" font-family="Arial,sans-serif" font-size="12">You · 12 Mar</text><text x="581" y="475" fill="#F4EEE3" font-family="Arial,sans-serif" font-size="15">Ok, show me some NFT examples.</text>
+<rect x="510" y="530" width="824" height="198" rx="15" fill="#292824"/><circle cx="548" cy="570" r="19" fill="url(#gold)"/><text x="548" y="577" text-anchor="middle" fill="#111" font-family="Arial,sans-serif" font-size="18" font-weight="700">K</text><text x="581" y="566" fill="#D4CCBF" font-family="Arial,sans-serif" font-size="12">KLONY AI</text><text x="581" y="597" fill="#EEE8DC" font-family="Arial,sans-serif" font-size="14">Sure, here is an example of NFTs.</text><text x="581" y="622" fill="#EEE8DC" font-family="Arial,sans-serif" font-size="14">Rebels is a collection of dynamic NFTs, a canvas for your digital identity.</text>
+<rect x="581" y="644" width="660" height="66" rx="11" fill="#242424"/>
+<g><rect x="591" y="651" width="118" height="52" rx="8" fill="#788B72"/><rect x="717" y="651" width="118" height="52" rx="8" fill="#B69A83"/><rect x="843" y="651" width="118" height="52" rx="8" fill="#A7A2C4"/><rect x="969" y="651" width="118" height="52" rx="8" fill="#D5B93D"/><rect x="1095" y="651" width="136" height="52" rx="8" fill="#7776A6"/><g fill="#292824" opacity=".75"><path d="M624 694l8-30 12 0 9 30zM750 694l8-30 12 0 9 30zM876 694l8-30 12 0 9 30zM1002 694l8-30 12 0 9 30zM1135 694l8-30 12 0 9 30z"/></g><g fill="#D7D4CC" opacity=".9"><circle cx="638" cy="666" r="9"/><circle cx="764" cy="666" r="9"/><circle cx="890" cy="666" r="9"/><circle cx="1016" cy="666" r="9"/><circle cx="1149" cy="666" r="9"/></g></g>
+<rect x="862" y="747" width="170" height="38" rx="9" fill="#1D1D1D" stroke="#3B3C45"/><path d="M883 760a7 7 0 1 1-2 8" fill="none" stroke="#B6B7BF" stroke-width="1.7" stroke-linecap="round"/><text x="950" y="771" text-anchor="middle" fill="#D5D5DB" font-family="Arial,sans-serif" font-size="12">Regenerate answer</text>
+<rect x="510" y="798" width="824" height="56" rx="14" fill="#171717" stroke="#333"/><text x="538" y="832" fill="#AAA397" font-family="Arial,sans-serif" font-size="14">Message KLONY...</text><path d="M1261 817v14a7 7 0 0 1-14 0v-17a4 4 0 0 1 8 0v16a1 1 0 0 1-2 0v-14" fill="none" stroke="#C1B9AC" stroke-width="1.8" stroke-linecap="round"/><rect x="1284" y="807" width="38" height="38" rx="10" fill="url(#gold)"/><path d="M1297 817l13 9-13 9z" fill="#111"/>
+</g>
+<rect x="70" y="54" width="1300" height="792" rx="22" fill="none" stroke="#333" stroke-width="1.5"/>
+</svg>
