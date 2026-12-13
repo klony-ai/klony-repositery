@@ -497,7 +497,7 @@
     "chat": {
       "target": "mobile-phones",
       "canvas": "390x844-reference",
-      "layout": "curved-left-navigation-rail + single-active-chat-panel",
+      "layout": "chat-list-with-curved-left-navigation-rail + full-screen-conversation",
       "navigationRail": {
         "width": 64,
         "position": "left",
@@ -588,28 +588,37 @@
             "background": "#F2C94C",
             "iconColor": "#111111"
           }
+        },
+        "navigationRail": {
+          "visible": false,
+          "reason": "maximize-reading-and-composer-width"
         }
       },
       "navigationBehavior": {
         "mode": "single-panel",
+        "chatList": "show-curved-left-navigation-rail",
         "chatListToConversation": "open-selected-conversation",
+        "conversation": "full-screen-without-global-navigation-rail",
         "conversationToChatList": "header-back-action",
-        "railRemainsVisible": true,
-        "preserveScrollPosition": true
+        "railVisibleOnChatList": true,
+        "railVisibleOnConversation": false,
+        "preserveChatListScrollPosition": true
       },
       "dimensions": {
         "navigationRailWidth": 64,
         "content": "remaining-viewport-width",
         "minimumContentWidth": 280,
         "headerHeight": 64,
-        "safeArea": "respect-device-safe-areas"
+        "safeArea": "respect-device-safe-areas",
+        "conversationContent": "full-viewport-width"
       },
       "colorsReference": "designTokens.colors",
       "preview": "docs/images/mobile-chat-preview.svg",
       "notes": [
         "This is a phone-specific layout, not a scaled tablet layout.",
-        "The left rail remains visible on both the chat list and active conversation screens.",
-        "The chat list and active conversation occupy the same content area as separate mobile navigation states.",
+        "The curved left navigation rail is visible on the Chat List screen only.",
+        "Opening a conversation hides the global navigation rail and uses the full phone width for messages.",
+        "The conversation header back action returns to the Chat List and restores its previous scroll position.",
         "Use the existing tablet design tokens for color, typography, borders, and surfaces; do not introduce a separate palette.",
         "SVG content is a design preview and does not imply that application behavior is implemented."
       ]
