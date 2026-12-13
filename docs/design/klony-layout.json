@@ -350,7 +350,7 @@
             "revoke-session",
             "sign-out-other-devices"
           ],
-          "preview": "docs/images/tablet-security-preview.svg"
+          "preview": "profile/images/security.svg"
         },
         "subscriptionAndUsage": {
           "sections": [
@@ -366,7 +366,7 @@
             "review-invoices",
             "manage-payment-method"
           ],
-          "preview": "docs/images/tablet-subscription-usage-preview.svg"
+          "preview": "profile/images/subscription-usage.svg"
         },
         "notifications": {
           "channels": [
@@ -384,7 +384,7 @@
             "enabled",
             "disabled"
           ],
-          "preview": "docs/images/tablet-notifications-preview.svg"
+          "preview": "profile/images/notifications.svg"
         },
         "preferences": {
           "sections": [
@@ -397,7 +397,7 @@
             "accessibility"
           ],
           "themeControl": "shared-navigation-rail",
-          "preview": "docs/images/tablet-preferences-preview.svg"
+          "preview": "profile/images/preferences.svg"
         },
         "teamAndMembers": {
           "sections": [
@@ -419,7 +419,7 @@
             "revoke-invitation",
             "remove-member"
           ],
-          "preview": "docs/images/tablet-team-members-preview.svg"
+          "preview": "profile/images/team-members.svg"
         }
       },
       "responsive": {
@@ -432,7 +432,7 @@
         "Account data shown in the SVG is illustrative placeholder content.",
         "Each Profile sidebar section has its own dedicated tablet SVG preview."
       ],
-      "preview": "docs/images/tablet-profile-preview.svg"
+      "preview": "profile/images/personal-information.svg"
     }
   }
 }
