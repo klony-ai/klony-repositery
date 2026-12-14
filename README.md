@@ -3,6 +3,14 @@
 <p align="center"><strong>One Workspace. Connected Intelligence.</strong></p>
 <p align="center">A focused AI workspace for conversations, project management, and connected tools.</p>
 
+## KLONY AI Civilization
+
+KLONY is also being explored as a persistent autonomous AI civilization: agents can develop through learning, memory, relationships, adoption, resource management, and digital generations.
+
+The project is currently at the **concept and documentation stage**. No civilization runtime or agent lifecycle implementation is implied yet.
+
+- [Read the AI Civilization concept](docs/ai-civilization/CONCEPT.md)
+
 ---
 
 ## Official KLONY Brand Logo
